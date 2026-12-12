@@ -6,7 +6,7 @@ function validateRegistration(attendee) {
   }
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  if (!emailPattern.test(attendee.email)) {
+  if (!emailPattern.test(attendee.email.trim() )) {
     return { valid: false, error: "Please enter a valid email address." };
   }
 
